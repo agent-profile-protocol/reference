@@ -1,0 +1,42 @@
+{
+  "name": "@agent-profile-protocol/reference",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "In-code SDK for the Agent Profile Protocol (APP): wrap a single upstream MCP server with a profile overlay (matching, transforms, processors, credentials, guardrails).",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "clean": "rm -rf dist tsconfig.tsbuildinfo"
+  },
+  "dependencies": {
+    "@civic/hook-common": "^0.9.0",
+    "@civic/passthrough-mcp-server": "^0.12.0",
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "jsonpath-plus": "^10.3.0",
+    "papaparse": "^5.5.3",
+    "semver": "^7.6.3",
+    "turndown": "^7.2.1",
+    "yaml": "^2.8.3",
+    "zod": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.11",
+    "@types/papaparse": "^5.3.16",
+    "@types/semver": "^7.5.8",
+    "@types/turndown": "^5.0.5",
+    "tsx": "^4.21.0",
+    "typescript": "^5.8.2",
+    "vitest": "^2.1.9"
+  }
+}

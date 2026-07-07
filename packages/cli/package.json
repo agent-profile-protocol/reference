@@ -1,0 +1,29 @@
+{
+  "name": "@agent-profile-protocol/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Agent Profile Protocol (APP) CLI: a stdio MCP passthrough that applies an APP profile overlay to one upstream MCP server, built on @agent-profile-protocol/reference.",
+  "bin": {
+    "app-proxy": "./dist/stdio.js"
+  },
+  "scripts": {
+    "dev:stdio": "tsx watch src/stdio.ts",
+    "start:stdio": "node --import tsx src/stdio.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "clean": "rm -rf dist tsconfig.tsbuildinfo"
+  },
+  "dependencies": {
+    "@agent-profile-protocol/reference": "workspace:*",
+    "zod": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.11",
+    "tsx": "^4.21.0",
+    "typescript": "^5.8.2",
+    "vitest": "^2.1.9"
+  }
+}

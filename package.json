@@ -1,0 +1,24 @@
+{
+  "name": "agent-profile-protocol-reference",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reference implementation of the Agent Profile Protocol (APP): an in-code SDK and a thin CLI that wrap a single upstream MCP server with a profile overlay.",
+  "type": "module",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev --concurrency=10",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "clean": "turbo run clean && rm -rf node_modules/.cache"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "turbo": "2.8.10",
+    "typescript": "^5.8.2"
+  },
+  "packageManager": "pnpm@10.26.0",
+  "engines": {
+    "node": ">=20"
+  }
+}
